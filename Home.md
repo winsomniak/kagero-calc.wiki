@@ -31,3 +31,7 @@ If you need help setting up testing, I'm not surprised. Theres some stuff missin
 Cheers,
 
 -Winsomniak
+
+### Useful Resources
+#### https://jsonlint.com/
+Use this before submitting pull requests with changes to JSON to make sure there are no trailing commas or other issues. Thanks!
